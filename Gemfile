@@ -11,11 +11,11 @@ gem 'csv', '~> 3.3.7'
 gem 'devise', '~> 5.0.4'
 gem 'hamlit', '~> 4.0.0'
 gem 'importmap-rails', '~> 2.2.3'
-gem 'pg', '~> 1.7.0'
-gem 'puma', '~> 8.1.2'
+gem 'pg', '~> 1.7.1'
+gem 'puma', '~> 8.2.0'
 gem 'rack-timeout', '~> 0.7.0'
 gem 'rails', '~> 8.1.3'
-gem 'redis', '~> 6.0.0'
+gem 'redis', '~> 6.1.1'
 gem 'sprockets-rails', '~> 3.5.2'
 gem 'stimulus-rails', '~> 1.3.4'
 gem 'turbo-rails', '~> 2.0.23'
@@ -28,11 +28,11 @@ end
 
 group :development do
   gem 'haml_lint', '~> 0.78.0', require: false
-  gem 'rubocop', '~> 1.92.3', require: false
+  gem 'rubocop', '~> 1.93.0', require: false
   gem 'rubocop-factory_bot', '~> 2.28.0', require: false
   gem 'rubocop-performance', '~> 1.27.0', require: false
   gem 'rubocop-rails', '~> 2.38.0', require: false
-  gem 'rubocop-rspec', '~> 3.10.2', require: false
+  gem 'rubocop-rspec', '~> 3.11.0', require: false
   gem 'rubocop-rspec_rails', '~> 2.33.0', require: false
 end
 
